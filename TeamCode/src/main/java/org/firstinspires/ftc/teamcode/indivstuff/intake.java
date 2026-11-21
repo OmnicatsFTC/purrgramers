@@ -32,7 +32,7 @@ public class intake {
 
         //sets up the servo
         smallIndexer = hwMap.get(CRServo.class, "rampServo");
-        smallIndexer.setDirection(CRServo.Direction.FORWARD);
+        smallIndexer.setDirection(CRServo.Direction.REVERSE);
     }
     //method for actually running the code, sets the motor speed to different values
     //(either negative or postive for both directions, we don't know which is which yet)
