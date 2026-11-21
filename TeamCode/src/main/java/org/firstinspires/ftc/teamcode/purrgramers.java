@@ -57,7 +57,7 @@ public class purrgramers extends OpMode {
         drive.drive(forward,strafe,rotate);
 
 
-        boolean shooterButton1 = gamepad1.b;
+        boolean shooterButton1 = gamepad1.bWasPressed();
         shooter.shooterRun(shooterButton1);
 
         boolean servo = gamepad1.x;
@@ -70,7 +70,7 @@ public class purrgramers extends OpMode {
         if (gamepad1.leftTriggerWasPressed()){
             shooter.setPower(0.15);
         } else if(gamepad1.rightTriggerWasPressed()){
-            shooter.setPower(.53);
+            shooter.setPower(.33);
         } else if (gamepad1.leftTriggerWasReleased()){
             shooter.setPower(0);
         } else if (gamepad1.rightTriggerWasReleased()){

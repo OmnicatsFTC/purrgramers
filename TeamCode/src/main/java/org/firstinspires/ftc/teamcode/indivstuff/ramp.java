@@ -17,11 +17,10 @@ public class ramp {
 
         //sets up the servo
         smallIndexer = hwMap.get(CRServo.class, "rampServo");
-        smallIndexer.setDirection(CRServo.Direction.FORWARD);
     }
     public void indexerRun(boolean button){
         if(button == true){
-            smallIndexer.setPower(1);
+            smallIndexer.setPower(-1);
             mainIndexer.setPower(1);
         } else if (button == false) {
             smallIndexer.setPower(0);
@@ -29,3 +28,4 @@ public class ramp {
         }
     }
 }
+//hi

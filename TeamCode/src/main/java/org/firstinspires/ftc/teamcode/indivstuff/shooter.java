@@ -18,7 +18,9 @@ import com.qualcomm.robotcore.hardware.HardwareMap;
 import org.firstinspires.ftc.ftccommon.external.OnCreate;
 
 public class shooter {
+    boolean shooterflag = false;
     private DcMotorEx shooter;
+    double targetRPM = 100;
 
     public void init(HardwareMap hwMap){
         shooter = hwMap.get(DcMotorEx.class, "shooter");
@@ -29,15 +31,14 @@ public class shooter {
     boolean shooterRun = false;
     boolean lastPressed = false;
     public void shooterRun(boolean button1){
-        boolean shootertrue = button1;
-
-        if (shootertrue && !lastPressed) {
-            shooterRun = !shooterRun;
+        //boolean shootertrue = button1;
+        if (button1){
+            shooterflag=!shooterflag;
         }
-        lastPressed = shootertrue;
 
-        if (shooterRun) {
-            shooter.setVelocity(1850);
+
+        if (shooterflag) {
+            shooter.setVelocity(targetRPM);
         } else {
             shooter.setVelocity(0);
         }
