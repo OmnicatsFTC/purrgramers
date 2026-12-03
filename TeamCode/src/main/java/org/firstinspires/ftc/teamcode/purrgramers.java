@@ -65,6 +65,8 @@ public class purrgramers extends OpMode {
         boolean intake2 = gamepad1.right_bumper;
         intake.intakeRun(intake1, intake2, servo);
 
+
+
         //shooter code bc the gamepad won't work if in a separate file for some reason?
         /*
         if (gamepad1.leftTriggerWasPressed()){
@@ -78,7 +80,8 @@ public class purrgramers extends OpMode {
         }
          */
 
-
+        telemetry.addData("Measured Velocity", shooter.getvelocity());
+        telemetry.update();
     }
 //nothing else :)
 }

@@ -20,9 +20,10 @@ import org.firstinspires.ftc.ftccommon.external.OnCreate;
 public class shooter {
     boolean shooterflag = false;
     private DcMotorEx shooter;
-    double targetRPM = 100;
+    double targetRPM = 175;
 
     public void init(HardwareMap hwMap){
+
         shooter = hwMap.get(DcMotorEx.class, "shooter");
         shooter.setDirection(DcMotorSimple.Direction.FORWARD);
         shooter.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
@@ -43,9 +44,12 @@ public class shooter {
             shooter.setVelocity(0);
         }
         }
+    public double getvelocity() {return Math.abs(shooter.getVelocity()) / 28.0 * 60.0;}
     public void shootatvelocity(double velocity){
         shooter.setVelocity(velocity);
     }
     }
+
+
 
 
