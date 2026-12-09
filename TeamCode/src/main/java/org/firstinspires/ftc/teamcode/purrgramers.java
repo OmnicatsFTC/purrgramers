@@ -67,9 +67,10 @@ public class purrgramers extends OpMode {
         boolean rampButton = gamepad1.y;
         //indexer.indexerRun(rampButton); //hi
 
-        boolean intake1 = gamepad1.left_bumper;
-        boolean intake2 = gamepad1.right_bumper;
-        intake.intakeRun(intake1, intake2);
+        boolean indexerin = gamepad1.circleWasPressed();
+        boolean indexersmall = gamepad1.squareWasPressed();
+        intake.intakeRun(indexerin);
+        intake.smindexer(indexersmall);
 
         //shooter code bc the gamepad won't work if in a separate file for some reason?
         /*
