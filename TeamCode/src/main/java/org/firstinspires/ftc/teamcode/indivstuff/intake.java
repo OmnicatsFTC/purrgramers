@@ -70,3 +70,11 @@ public class intake {
         }}
     }
 }
+//front_left_drive = port 0
+//front_right_drive = port 1
+//back_left drive = port 2
+//back_right_drive = port 3
+//rampServo = port 0
+//port 1 = rights
+//pusher = port 2
+//all above is for control hub
