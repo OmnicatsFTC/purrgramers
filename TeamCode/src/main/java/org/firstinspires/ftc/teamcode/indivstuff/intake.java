@@ -16,7 +16,7 @@ public class intake {
     //makes the motor
     private DcMotor intakeMotor;
     private DcMotorEx mainIndexer;
-    private CRServo smallIndexer;
+    private CRServo servoindexer;
 
     boolean indexerFlag=false;
     boolean intakeFlag=false;
@@ -33,8 +33,8 @@ public class intake {
         mainIndexer.setDirection(DcMotorSimple.Direction.FORWARD);
         mainIndexer.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 
-        smallIndexer = hwMap.get(CRServo.class, "rampServo");
-        smallIndexer.setDirection(CRServo.Direction.FORWARD);
+        servoindexer = hwMap.get(CRServo.class, "rampServo");
+        servoindexer.setDirection(CRServo.Direction.FORWARD);
     }
     //method for actually running the code, sets the motor speed to different values
     //depending on which bumper was pressed
@@ -60,13 +60,13 @@ public class intake {
 
             }}
     }
-    public void smindexer(boolean indexersm){
-        if (indexersm) {
+    public void servoindexer(boolean indexerservo){
+        if (indexerservo) {
             indexerFlag =!indexerFlag;
             if(indexerFlag){
-            smallIndexer.setPower(.5);
+            servoindexer.setPower(.5);
         } else {
-            smallIndexer.setPower(0);
+            servoindexer.setPower(0);
         }}
     }
 }
