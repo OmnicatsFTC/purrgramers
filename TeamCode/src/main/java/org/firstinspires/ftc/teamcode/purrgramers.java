@@ -70,7 +70,7 @@ public class purrgramers extends OpMode {
         boolean indexerin = gamepad1.circleWasPressed();
         boolean indexersmall = gamepad1.squareWasPressed();
         intake.intakeRun(indexerin);
-        intake.smindexer(indexersmall);
+        intake.servoindexer(indexersmall);
 
         //shooter code bc the gamepad won't work if in a separate file for some reason?
         /*
