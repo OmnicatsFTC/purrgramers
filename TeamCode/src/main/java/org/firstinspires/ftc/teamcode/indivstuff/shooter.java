@@ -20,7 +20,7 @@ import org.firstinspires.ftc.ftccommon.external.OnCreate;
 public class shooter {
     boolean shooterflag = false;
     private DcMotorEx shooter;
-    double targetRPM = 175;
+    double targetRPM = 1800;
 
     public void init(HardwareMap hwMap){
 

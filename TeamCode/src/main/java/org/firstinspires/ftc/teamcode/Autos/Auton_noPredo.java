@@ -5,6 +5,8 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.ElapsedTime;
 import org.firstinspires.ftc.teamcode.indivstuff.shooter;
+import org.firstinspires.ftc.teamcode.indivstuff.intake;
+
 
 @Autonomous(name="Auton shoot", group="Linear Opmode")
 public class Auton_noPredo extends LinearOpMode {
@@ -16,6 +18,9 @@ public class Auton_noPredo extends LinearOpMode {
     private DcMotor rightBack = null;
 
     shooter shooter = new shooter();
+
+    intake smallIndexer = new intake();
+    intake mainIndexer = new intake();
 
     private ElapsedTime runtime = new ElapsedTime();
     @Override
@@ -80,6 +85,9 @@ public class Auton_noPredo extends LinearOpMode {
         rightBack.setPower(0);
 //        shooter.setVelocity(1850);
         shooter.shootatvelocity(1850);
+        smallIndexer.setPower(1);
+        mainIndexer.setVelocity(2000);
+
 
         sleep(1000);
 
@@ -88,6 +96,7 @@ public class Auton_noPredo extends LinearOpMode {
         leftBack.setPower(-1);
         rightBack.setPower(-1);
         shooter.shootatvelocity(0);
+
 
     }
 }
